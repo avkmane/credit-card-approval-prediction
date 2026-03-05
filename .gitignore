@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+
+# Data / outputs / models (don’t upload heavy files)
+data/
+outputs/
+models/
+
+# OS / editor
+.DS_Store
+.vscode/
